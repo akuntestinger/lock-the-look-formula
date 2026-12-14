@@ -13,3 +13,4 @@ Built for the "Lock the Character, Lock the Look" bounty on [make.fun](https://m
 python3 main.py
 # writes /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt)
 ```
+[![reward](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/akuntestinger/lock-the-look-formula/reward.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-lock-the-character-lock-the-look-5384e976)
